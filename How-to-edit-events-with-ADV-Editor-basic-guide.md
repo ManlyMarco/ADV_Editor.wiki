@@ -25,7 +25,9 @@ You can drag bottom right corner of windows to resize them.
 # What commands to use / how to make simple events
 For the most part you want to use commands that start with Chara since they are made to target characters added to the ADV scene from the start (e.g. CharaLookEyes, CharaLookNeck).
 
-The most important and basic command is **Text**. It takes the person talking and the text itself. Here are the most commonly used person variables (They are replaced based on what’s in the variables. You can also just type normal names.)* HeroineFullName = [H名前]
+The most important and basic command is **Text**. It takes the person talking and the text itself. Here are the most commonly used person variables (They are replaced based on what’s in the variables. You can also just type normal names.)
+* HeroineName = [H名]
+* HeroineFullName = [H名前]
 * Narrator = (empty)
 * PlayerName = [P名]
 * PlayerFullName = [P名前]
