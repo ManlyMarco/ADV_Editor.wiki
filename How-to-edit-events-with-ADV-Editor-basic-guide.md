@@ -3,7 +3,7 @@
 2. Optionally apply latest HF Patch, or update/install latest BepInEx 5.x, BepisPlugins, ModdingAPI and CheatTools for your game.
 3. Install latest ADVEditor plugin.
 # How to use ADVEditor
-1. Start and ADV event (adventure event, basically when you talk to a girl and there’s a text box at the bottom that you click to proceed).
+1. Start an ADV event (adventure event, basically when you talk to a girl and there’s a text box at the bottom that you click to proceed).
 2. Press Shift+Pause to open ADVEditor. (You can change the hotkey in Plugin Settings, press F1 then “Plugin Settings” tab and search for “adv editor”).
 
 You should see contents of the current ADV event in the middle window (the command list). The current text like should be highlighted in green – that’s the “cursor” that you can move freely by clicking the > buttons. Try progressing the dialog and changing the cursor position to see how it works. 
