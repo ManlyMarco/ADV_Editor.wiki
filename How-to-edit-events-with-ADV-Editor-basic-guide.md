@@ -44,6 +44,8 @@ To change the pose of a character, use the **CharaMotion** command. Most useful 
 5. You can make the preview easier to see by turning off Normals and Bones in the Render menu at top right.
 6. You can use names in the Name column with the CharaMotion command. (e.g. CharaMotion, 0, Stand_05_00).
 
+You can see how the commands are implemented in game code by opening Assembly-CSharp.dll in dnSpy/ilSpy and checking CommandList.CommandGet (in KK) or CommandGenerator.Create (in KKS).
+
 # Links / further reading
 You can see some example custom scripts here (it’s in code form, but it’s basically identical to what’s shown in the command window) https://github.com/ManlyMarco/KK_PantyFairy/blob/ab5831efac4fff0b35863da008113cf02f02b7a3/src/KKS_PantyFairy/CustomEvents.cs
 
